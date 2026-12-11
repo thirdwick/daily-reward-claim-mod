@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "loginloot",
+    "name": "Daily Beacon",
+    "description": "A lightweight in-game interface for Hypixel daily rewards.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": [
+      "Tarot"
+    ],
+    "dependencies": []
+  }
+]
